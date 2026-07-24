@@ -20,7 +20,7 @@ docling>=2.69.0
 pypdf>=5.0.0
 
 # LLM Integration
-pybreaker>=1.2.0
+pybreaker>=1.4.1
 pysbd>=0.3.4
 
 # Email
